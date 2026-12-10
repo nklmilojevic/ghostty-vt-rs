@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.4.0 - 2026-12-10
+
+This release moves to libghostty-vt 1.1.0, tag vt-1.1.0. Your terminal gains Win32 keyboard input and new terminal data values.
+
+### New features
+
+- Updates the library to libghostty-vt 1.1.0, tag vt-1.1.0. Adds Win32 key events through `KeyEventWin32` and the `WIN32_INPUT` option. Adds the `TerminalData` values `MOUSE_SHIFT_CAPTURE` and `MODIFY_OTHER_KEYS_STATE_2`.
+
 ## v0.3.1 - 2026-11-28
 
 This release updates the built libghostty-vt library to version 1.0.2, tag vt-1.0.2. It gives you the bug fixes and performance improvements from libghostty-vt 1.0.1 and 1.0.2.
