@@ -1,14 +1,14 @@
 // Written by .github/workflows/prebuilt.yml from the release `ghostty-<commit12>`: the Ghostty
 // commit the archives were built from, and the SHA-256 of each target's archive. A commit other
 // than build.rs's GHOSTTY_COMMIT means no prebuilt library for any target.
-const PREBUILT_COMMIT: &str = "573c4a21e02311ae87844af26b6a7a179f82858e";
+const PREBUILT_COMMIT: &str = "58deb5fb92503433c9da25047f9e7932b0ef1a2c";
 const PREBUILT: &[(&str, &str)] = &[
-    ("aarch64-apple-darwin", "138eaa723c92c444203f994914d6ddee5994f60d72d2b357e1ea39b4f70a3e16"),
-    ("aarch64-apple-ios-sim", "563e6a374652df6b8e68743a9b8c9b7e42f8a6e13621d3f12cda56d89afb3083"),
-    ("aarch64-apple-ios", "543e09968d04aaa946313ecab26f7587769ab8d76863bd1f0fd203617954650a"),
-    ("aarch64-unknown-linux-gnu", "8b9e3b8507cb75f75bdb42b34e45fbb38bd0da8f401b8000f1c2a4a0fc412125"),
-    ("aarch64-unknown-linux-musl", "7861ebece396d7476b4908696277b2db0e827ce5b7e81f9c10e5180cd613fa52"),
-    ("wasm32-unknown-unknown", "6c36eb0a97c853ffd541ebac4a76e42d99169bf2c591550659113fcf3599a232"),
-    ("x86_64-unknown-linux-gnu", "69ce162abb4fff54135489a2e970a3de7ca5cdcd5b27f97d537a39c2242b4d6e"),
-    ("x86_64-unknown-linux-musl", "abd7a244c82526c493649430f3ca4123047205079db008a3203eb347626c9f9e"),
+    ("aarch64-apple-darwin", "5c5e0101a60bdedf3ec7ec331fd23da91e6276901aa16f56fd65f20ebc1b358b"),
+    ("aarch64-apple-ios-sim", "def517a5010747d7c0a01d00ccd0746430d084dd48390d09de02862770b24f67"),
+    ("aarch64-apple-ios", "1e9c59eee2671e394161184948a0c07969aa0aa8f9991e9f1b0d71662483b953"),
+    ("aarch64-unknown-linux-gnu", "4662d08fee92b85f86a95879c67794e16798ec0f68b0c28653a49b22c2dbe28c"),
+    ("aarch64-unknown-linux-musl", "ade6978f3cec6c337134c37e5162f8894a6ddffbca48f768e128fd2fb53c761c"),
+    ("wasm32-unknown-unknown", "385c7946ca1167373c65565c9024a29bde576043081aab7707d00ca781effd81"),
+    ("x86_64-unknown-linux-gnu", "70ecd3fe163fc0c93d77cbf5de44cf787128c0f41e055551f96b3fcd32691678"),
+    ("x86_64-unknown-linux-musl", "416e374e591bef73025596f50d266daee8eb10afb6b5e9e792fb3f1512680aaf"),
 ];
